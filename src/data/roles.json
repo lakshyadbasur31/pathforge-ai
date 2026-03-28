@@ -1,0 +1,5 @@
+{
+  "frontend": ["html", "css", "javascript", "react"],
+  "backend": ["node", "express", "mongodb"],
+  "fullstack": ["html", "css", "javascript", "react", "node", "express", "mongodb"]
+}
